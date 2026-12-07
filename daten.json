@@ -1,0 +1,14 @@
+{
+  "_hinweis": "Angaben von Philipp (30.11.2026). Nach einer Änderung `python3 bauen.py` ausführen. Leere Pflichtangaben erscheinen als gelb markierte Platzhalter. USTID und TELEFON sind freiwillig: leer = Zeile entfällt.",
+  "NAME": "Philipp Stach",
+  "STRASSE": "Brunnenstraße 20",
+  "PLZ_ORT": "28203 Bremen",
+  "MAIL": "Philipp.Stach@icloud.com",
+  "TELEFON": "",
+  "USTID": "",
+  "SEITEN_ADRESSE": "https://philippstach.github.io/partie-ios/",
+  "STAND": "07.12.2026",
+  "STAND_EN": "7 December 2026",
+  "STAND_ES": "7 de diciembre de 2026",
+  "STAND_FR": "7 décembre 2026"
+}
