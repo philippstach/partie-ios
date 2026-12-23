@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!-- Seite für geteilte Links aus Partie, wenn die App nicht installiert ist. Sie liest nur die eigene Adresse und sendet nichts. -->
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="apple-itunes-app" content="app-id=6831320908">
+<title>Partie</title>
+<style>
+  :root { color-scheme: light dark; --grund: #f4f1fb; --text: #1d1b22; --leise: #5e5a66; --akzent: #5b3fd1; }
+  @media (prefers-color-scheme: dark) { :root { --grund: #17141f; --text: #f2eff8; --leise: #aaa4b6; --akzent: #9d88ff; } }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--grund); color: var(--text);
+         font: 17px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif; }
+  main { max-width: 26rem; padding: 2rem 1.5rem; text-align: center; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; }
+  p { color: var(--leise); margin: .5rem 0 1.75rem; }
+  a.knopf { display: block; margin: .75rem 0; padding: .9rem 1rem; border-radius: 999px; text-decoration: none; font-weight: 600; }
+  a.voll { background: var(--akzent); color: #fff; }
+  a.rand { border: 1.5px solid var(--akzent); color: var(--akzent); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Partie</h1>
+  <p id="satz"></p>
+  <a class="knopf voll" id="oeffnen" hidden></a>
+  <a class="knopf rand" id="laden" href="https://apps.apple.com/app/id6831320908"></a>
+</main>
+<script>
+(function () {
+  // Texte in den vier Sprachen der App.
+  var T = {
+    de: { link: "Jemand hat dir einen Link aus Partie geschickt. Öffne ihn in der App.", sonst: "Diese Seite gibt es nicht.",
+          oeffnen: "In Partie öffnen", laden: "Partie im App Store laden" },
+    en: { link: "Someone sent you a link from Partie. Open it in the app.", sonst: "This page doesn’t exist.",
+          oeffnen: "Open in Partie", laden: "Get Partie on the App Store" },
+    es: { link: "Alguien te ha enviado un enlace de Partie. Ábrelo en la app.", sonst: "Esta página no existe.",
+          oeffnen: "Abrir en Partie", laden: "Descargar Partie en el App Store" },
+    fr: { link: "Quelqu’un t’a envoyé un lien de Partie. Ouvre-le dans l’app.", sonst: "Cette page n’existe pas.",
+          oeffnen: "Ouvrir dans Partie", laden: "Télécharger Partie sur l’App Store" }
+  };
+  var sprache = (navigator.language || "de").slice(0, 2).toLowerCase();
+  var t = T[sprache] || T.en;
+  document.documentElement.lang = T[sprache] ? sprache : "en";
+
+  // https://<netz>/<ort>/<rest>?<angaben> → partie://<ort>/<rest>?<angaben>.
+  var VORNE = "/partie-ios/";
+  var ORTE = ["runde", "duell", "aufgabe", "vorlage", "spiel", "tagesraetsel"];
+  var pfad = location.pathname;
+  var innen = null;
+  if (pfad.indexOf(VORNE) === 0) {
+    var rest = pfad.slice(VORNE.length);
+    var ort = rest.split("/")[0].toLowerCase();
+    if (ORTE.indexOf(ort) >= 0 && /^[A-Za-z0-9\/%._~-]*$/.test(rest) && location.search.length <= 6000) {
+      innen = "partie://" + rest + location.search;
+    }
+  }
+  document.getElementById("satz").textContent = innen ? t.link : t.sonst;
+  document.getElementById("laden").textContent = t.laden;
+  if (innen) {
+    var a = document.getElementById("oeffnen");
+    a.textContent = t.oeffnen;
+    a.href = innen;
+    a.hidden = false;
+  }
+})();
+</script>
+</body>
+</html>
