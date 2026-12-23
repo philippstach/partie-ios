@@ -106,7 +106,7 @@ DE = {}
 
 DE["datenschutz"] = ("Datenschutzerklärung", f"""
 <h1>Datenschutzerklärung</h1>
-<div class="kurz"><strong>Kurz gesagt:</strong> Die App „{APP}“ sammelt keine Daten über dich. Es gibt kein Konto, keine Werbung, kein Tracking und keine Auswertung. Was du in der App tust, bleibt auf deinem Gerät, in deiner eigenen iCloud (wenn du sie einschaltest) oder bei Apple (Game Center, App Store). Der Anbieter sieht davon nichts.</div>
+<div class="kurz"><strong>Kurz gesagt:</strong> Die App „{APP}“ sammelt keine Daten über dich. Es gibt kein Konto, keine Werbung, kein Tracking und keine Auswertung. Was du in der App tust, bleibt auf deinem Gerät, in deiner eigenen iCloud (wenn sie auf deinem Gerät für Partie an ist) oder bei Apple (Game Center, App Store). Der Anbieter sieht davon nichts.</div>
 
 <h2>1. Verantwortlicher</h2>
 <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
@@ -123,13 +123,13 @@ DE["datenschutz"] = ("Datenschutzerklärung", f"""
 </ul>
 
 <h2>3. Daten auf deinem Gerät</h2>
-<p>Spielstände, Statistik, Erfolge, Einstellungen sowie die Spieler, die du anlegst (Name, auf Wunsch ein Profilfoto aus deiner Fotomediathek), speichert die App ausschließlich auf deinem Gerät. Das Profilfoto wählst du selbst über die Foto-Auswahl des Systems; die App erhält nur das gewählte Bild, keinen Zugriff auf deine Mediathek. Unter „Daten“ in den Einstellungen der App siehst du alles und kannst es löschen. Löschst du die App, sind diese Daten vom Gerät entfernt (außer in einer von dir eingeschalteten iCloud-Sicherung, siehe unten).</p>
+<p>Spielstände, Statistik, Erfolge, Einstellungen sowie die Spieler, die du anlegst (Name, auf Wunsch ein Profilfoto aus deiner Fotomediathek), speichert die App auf deinem Gerät und, wenn iCloud an ist, in deiner eigenen iCloud (siehe unten). Das Profilfoto wählst du selbst über die Foto-Auswahl des Systems; die App erhält nur das gewählte Bild, keinen Zugriff auf deine Mediathek. Unter „Daten“ in den Einstellungen der App siehst du alles und kannst es löschen. Löschst du die App, sind diese Daten vom Gerät entfernt (eine Kopie in deiner iCloud bleibt, siehe unten).</p>
 <p>Gibst du Namen von Mitspielerinnen und Mitspielern ein, verarbeitest du diese rein privat auf deinem Gerät.</p>
 
 <h2>4. Die Funktionen im Einzelnen</h2>
 <table>
 <tr><th>Funktion</th><th>Was passiert</th></tr>
-<tr><td>iCloud-Abgleich</td><td>Wenn du ihn einschaltest, legt die App einen Abgleich in <em>deiner privaten iCloud-Datenbank</em> (CloudKit) ab, damit deine eigenen Geräte denselben Stand haben. Die Daten liegen in deinem iCloud-Konto bei Apple. Der Anbieter hat keinen Zugriff darauf. Du kannst den Abgleich jederzeit ausschalten.</td></tr>
+<tr><td>iCloud-Abgleich</td><td>Ist iCloud auf deinem Gerät für Partie an, legt die App von selbst einen Abgleich in <em>deiner privaten iCloud-Datenbank</em> (CloudKit) ab, damit deine eigenen Geräte denselben Stand haben. Die Daten liegen in deinem iCloud-Konto bei Apple. Der Anbieter hat keinen Zugriff darauf. Ausschalten kannst du das jederzeit in den iOS-Einstellungen unter deinem Namen → iCloud.</td></tr>
 <tr><td>Game Center</td><td>Bist du bei Game Center angemeldet, meldet die App Bestwerte und Erfolge an Apple. Anzeigename und Sichtbarkeit bestimmst du in Game Center. Verarbeitet werden sie von Apple nach den Datenschutzregeln von Apple; der Anbieter erhält keine Daten.</td></tr>
 <tr><td>Online mit Freunden</td><td>Lädst du über Game Center jemanden zu einer Partie ein oder nimmst eine Einladung an, vermittelt Apple die Verbindung. Dein Anzeigename aus Game Center und die Spielzüge gehen an die Personen, mit denen du spielst. Einen eigenen Server des Anbieters gibt es dafür nicht; der Anbieter erhält nichts. Ohne Einladung findet keine Verbindung statt.</td></tr>
 <tr><td>Freunde herausfordern</td><td>Forderst du über Game Center jemanden heraus, dieselbe Partie zu spielen, legt Apple dafür eine Partie über Tage an. Darin stehen nur die Aufgabe (welches Spiel, Stufe und Startwert), dein Anzeigename aus Game Center und dein Ergebnis (zum Beispiel geschafft, Punkte oder Zeit). Die eingeladenen Personen sehen das und tragen ihr eigenes Ergebnis ein. Ein Einladungs-Link enthält dein Spiel, deinen Anzeigenamen und eine Zufallszahl, keine Kennung von dir. Apple vermittelt das nach seinen Datenschutzregeln; einen eigenen Server des Anbieters gibt es nicht, der Anbieter erhält nichts. Im Kinder-Modus gibt es keine Herausforderungen.</td></tr>
@@ -196,9 +196,9 @@ DE["support"] = ("Support", f"""
 
 <h2>Häufige Fragen</h2>
 <h3>Wie bekomme ich meine Spielstände auf ein neues Gerät?</h3>
-<p>Schalte in den Einstellungen der App den iCloud-Abgleich ein (auf allen Geräten mit derselben Apple-ID). Die Daten liegen in deiner privaten iCloud, nicht beim Anbieter.</p>
+<p>Melde dich auf allen Geräten mit derselben Apple-ID an und lass iCloud in den iOS-Einstellungen für Partie an. Dann gleicht die App von selbst ab, einen Schalter in der App brauchst du dafür nicht. Die Daten liegen in deiner privaten iCloud, nicht beim Anbieter.</p>
 <h3>Wie lösche ich meine Daten?</h3>
-<p>In den Einstellungen der App unter „Daten“ siehst du alles und kannst es löschen. Die App zu löschen entfernt alle Daten vom Gerät. Wenn du den iCloud-Abgleich genutzt hast, lösche den Eintrag zusätzlich in den iOS-Einstellungen unter Apple-ID → iCloud → Speicher verwalten.</p>
+<p>In den Einstellungen der App unter „Daten“ siehst du alles und kannst es löschen. Die App zu löschen entfernt alle Daten vom Gerät. War iCloud für Partie an, lösche den Eintrag zusätzlich in den iOS-Einstellungen unter Apple-ID → iCloud → Speicher verwalten.</p>
 <h3>Die Kamera liest meine Würfel nicht.</h3>
 <p>Lege die Würfel hell und nebeneinander auf eine ruhige Fläche. Prüfe in den iOS-Einstellungen, ob die Kamera für die App erlaubt ist. Alternativ lade ein Foto oder tippe die Augen ein.</p>
 <h3>Das zweite Gerät findet das Spielgerät nicht.</h3>
@@ -267,7 +267,7 @@ EN = {}
 
 EN["privacy"] = ("Privacy policy", f"""
 <h1>Privacy policy</h1>
-<div class="kurz"><strong>In short:</strong> The app “{APP}” collects no data about you. There is no account, no advertising, no tracking and no analytics. What you do in the app stays on your device, in your own iCloud (if you turn it on) or with Apple (Game Center, App Store). The provider sees none of it.</div>
+<div class="kurz"><strong>In short:</strong> The app “{APP}” collects no data about you. There is no account, no advertising, no tracking and no analytics. What you do in the app stays on your device, in your own iCloud (if it is on for Partie on your device) or with Apple (Game Center, App Store). The provider sees none of it.</div>
 
 <h2>1. Controller</h2>
 <p>The controller under the General Data Protection Regulation (GDPR) is:</p>
@@ -284,13 +284,13 @@ EN["privacy"] = ("Privacy policy", f"""
 </ul>
 
 <h2>3. Data on your device</h2>
-<p>Game progress, statistics, achievements, settings and the players you create (name, optionally a profile photo from your photo library) are stored only on your device. You choose the profile photo through the system photo picker; the app receives only the picture you pick, not access to your library. Under “Data” in the app settings you can see everything and delete it. Deleting the app removes this data from the device (except any iCloud copy you switched on, see below).</p>
+<p>Game progress, statistics, achievements, settings and the players you create (name, optionally a profile photo from your photo library) are stored on your device and, if iCloud is on, in your own iCloud (see below). You choose the profile photo through the system photo picker; the app receives only the picture you pick, not access to your library. Under “Data” in the app settings you can see everything and delete it. Deleting the app removes this data from the device (a copy in your iCloud remains, see below).</p>
 <p>If you enter names of fellow players, you process them purely privately on your own device.</p>
 
 <h2>4. Features in detail</h2>
 <table>
 <tr><th>Feature</th><th>What happens</th></tr>
-<tr><td>iCloud sync</td><td>If you turn it on, the app stores a sync copy in <em>your private iCloud database</em> (CloudKit) so your own devices have the same state. The data lives in your iCloud account at Apple. The provider has no access. You can turn it off at any time.</td></tr>
+<tr><td>iCloud sync</td><td>If iCloud is on for Partie on your device, the app automatically stores a sync copy in <em>your private iCloud database</em> (CloudKit) so your own devices have the same state. The data lives in your iCloud account at Apple. The provider has no access. You can turn this off at any time in iOS Settings under your name → iCloud.</td></tr>
 <tr><td>Game Center</td><td>If you are signed in to Game Center, the app reports high scores and achievements to Apple. You control your display name and visibility in Game Center. Apple processes them under Apple’s privacy rules; the provider receives no data.</td></tr>
 <tr><td>Online with friends</td><td>If you invite someone to a game through Game Center or accept an invitation, Apple sets up the connection. Your Game Center display name and the moves of the game go to the people you play with. The provider runs no server for this and receives nothing. Without an invitation, no connection is made.</td></tr>
 <tr><td>Challenge friends</td><td>If you challenge someone through Game Center to play the same game, Apple creates a turn-based match for it. It holds only the task (which game, level and starting value), your Game Center display name and your result (for example solved, points or time). The people you invite see this and add their own result. An invitation link contains your game, your display name and a random number, no identifier of you. Apple handles this under its privacy rules; the provider runs no server for it and receives nothing. There are no challenges in Kids Mode.</td></tr>
@@ -357,9 +357,9 @@ EN["support"] = ("Support", f"""
 
 <h2>Frequently asked questions</h2>
 <h3>How do I move my progress to a new device?</h3>
-<p>Turn on iCloud sync in the app settings (on all devices with the same Apple ID). The data lives in your private iCloud, not with the provider.</p>
+<p>Sign in with the same Apple ID on all devices and leave iCloud on for Partie in iOS Settings. The app then syncs automatically; there is no switch for this in the app. The data lives in your private iCloud, not with the provider.</p>
 <h3>How do I delete my data?</h3>
-<p>Under “Data” in the app settings you can see everything and delete it. Deleting the app removes all data from the device. If you used iCloud sync, also remove the entry in iOS Settings → Apple ID → iCloud → Manage Storage.</p>
+<p>Under “Data” in the app settings you can see everything and delete it. Deleting the app removes all data from the device. If iCloud was on for Partie, also remove the entry in iOS Settings → Apple ID → iCloud → Manage Storage.</p>
 <h3>The camera does not read my dice.</h3>
 <p>Place the dice side by side on a calm surface in good light. Check in iOS Settings that the camera is allowed for the app. Alternatively load a photo or enter the pips by tapping.</p>
 <h3>The second device does not find the game device.</h3>
@@ -429,7 +429,7 @@ ES = {}
 
 ES["privacidad"] = ("Política de privacidad", f"""
 <h1>Política de privacidad</h1>
-<div class="kurz"><strong>En pocas palabras:</strong> la app «{APP}» no recopila datos sobre ti. No hay cuenta, ni publicidad, ni seguimiento, ni analítica. Lo que haces en la app se queda en tu dispositivo, en tu propio iCloud (si lo activas) o en Apple (Game Center, App Store). El proveedor no ve nada de ello.</div>
+<div class="kurz"><strong>En pocas palabras:</strong> la app «{APP}» no recopila datos sobre ti. No hay cuenta, ni publicidad, ni seguimiento, ni analítica. Lo que haces en la app se queda en tu dispositivo, en tu propio iCloud (si está activado para Partie en tu dispositivo) o en Apple (Game Center, App Store). El proveedor no ve nada de ello.</div>
 <p><em>Esta página es una traducción. En caso de discrepancia prevalece la <a href="../de/datenschutz.html" hreflang="de">versión alemana</a>.</em></p>
 
 <h2>1. Responsable</h2>
@@ -447,13 +447,13 @@ ES["privacidad"] = ("Política de privacidad", f"""
 </ul>
 
 <h2>3. Datos en tu dispositivo</h2>
-<p>Las partidas, las estadísticas, los logros, los ajustes y los jugadores que creas (nombre y, si quieres, una foto de perfil) se guardan solo en tu dispositivo. La foto la eliges tú con el selector de fotos del sistema; la app recibe solo la imagen elegida, no acceso a tu fototeca. En «Datos», dentro de los ajustes de la app, puedes verlo todo y borrarlo. Si eliminas la app, estos datos desaparecen del dispositivo (salvo una copia en iCloud que hayas activado, véase abajo).</p>
+<p>Las partidas, las estadísticas, los logros, los ajustes y los jugadores que creas (nombre y, si quieres, una foto de perfil) se guardan en tu dispositivo y, si iCloud está activado, en tu propio iCloud (véase abajo). La foto la eliges tú con el selector de fotos del sistema; la app recibe solo la imagen elegida, no acceso a tu fototeca. En «Datos», dentro de los ajustes de la app, puedes verlo todo y borrarlo. Si eliminas la app, estos datos desaparecen del dispositivo (la copia en tu iCloud se conserva, véase abajo).</p>
 <p>Si introduces nombres de otras personas que juegan contigo, los tratas de forma puramente privada en tu dispositivo.</p>
 
 <h2>4. Las funciones, una a una</h2>
 <table>
 <tr><th>Función</th><th>Qué ocurre</th></tr>
-<tr><td>Sincronización con iCloud</td><td>Si la activas, la app guarda una copia en <em>tu base de datos privada de iCloud</em> (CloudKit) para que tus dispositivos tengan el mismo estado. Los datos están en tu cuenta de iCloud en Apple. El proveedor no tiene acceso. Puedes desactivarla en cualquier momento.</td></tr>
+<tr><td>Sincronización con iCloud</td><td>Si iCloud está activado para Partie en tu dispositivo, la app guarda automáticamente una copia en <em>tu base de datos privada de iCloud</em> (CloudKit) para que tus dispositivos tengan el mismo estado. Los datos están en tu cuenta de iCloud en Apple. El proveedor no tiene acceso. Puedes desactivarlo en cualquier momento en Ajustes de iOS, en tu nombre → iCloud.</td></tr>
 <tr><td>Game Center</td><td>Si has iniciado sesión en Game Center, la app envía a Apple tus mejores marcas y logros. Tú decides tu nombre visible y tu visibilidad en Game Center. Apple los trata según sus normas de privacidad; el proveedor no recibe datos.</td></tr>
 <tr><td>En línea con amigos</td><td>Si invitas a alguien a una partida mediante Game Center o aceptas una invitación, Apple establece la conexión. Tu nombre visible de Game Center y las jugadas llegan a las personas con las que juegas. El proveedor no tiene ningún servidor para ello y no recibe nada. Sin invitación no hay conexión.</td></tr>
 <tr><td>Retar a amigos</td><td>Si retas a alguien mediante Game Center a jugar la misma partida, Apple crea para ello una partida por turnos. Solo contiene la tarea (qué juego, nivel y valor inicial), tu nombre visible de Game Center y tu resultado (por ejemplo, resuelto, puntos o tiempo). Las personas invitadas lo ven y añaden su propio resultado. Un enlace de invitación contiene tu juego, tu nombre visible y un número aleatorio, ningún identificador tuyo. Apple lo gestiona según sus normas de privacidad; el proveedor no tiene ningún servidor para ello y no recibe nada. En el modo infantil no hay retos.</td></tr>
@@ -503,9 +503,9 @@ ES["soporte"] = ("Soporte", f"""
 
 <h2>Preguntas frecuentes</h2>
 <h3>¿Cómo paso mis partidas a un dispositivo nuevo?</h3>
-<p>Activa la sincronización con iCloud en los ajustes de la app (en todos los dispositivos con el mismo Apple ID). Los datos están en tu iCloud privado, no en poder del proveedor.</p>
+<p>Inicia sesión con el mismo Apple ID en todos los dispositivos y deja iCloud activado para Partie en Ajustes de iOS. La app se sincroniza entonces automáticamente; en la app no hay ningún interruptor para ello. Los datos están en tu iCloud privado, no en poder del proveedor.</p>
 <h3>¿Cómo borro mis datos?</h3>
-<p>En «Datos», dentro de los ajustes de la app, lo ves todo y puedes borrarlo. Eliminar la app borra todos los datos del dispositivo. Si has usado la sincronización con iCloud, borra además la entrada en Ajustes de iOS → Apple ID → iCloud → Gestionar almacenamiento.</p>
+<p>En «Datos», dentro de los ajustes de la app, lo ves todo y puedes borrarlo. Eliminar la app borra todos los datos del dispositivo. Si iCloud estaba activado para Partie, borra además la entrada en Ajustes de iOS → Apple ID → iCloud → Gestionar almacenamiento.</p>
 <h3>La cámara no lee mis dados.</h3>
 <p>Coloca los dados uno junto a otro sobre una superficie lisa y con buena luz. Comprueba en los Ajustes de iOS que la app tiene permiso para usar la cámara. También puedes introducir los puntos a mano.</p>
 <h3>El segundo dispositivo no encuentra el dispositivo de juego.</h3>
@@ -525,7 +525,7 @@ FR = {}
 
 FR["confidentialite"] = ("Politique de confidentialité", f"""
 <h1>Politique de confidentialité</h1>
-<div class="kurz"><strong>En bref :</strong> l’app « {APP} » ne collecte aucune donnée sur toi. Pas de compte, pas de publicité, pas de suivi, pas de mesure d’audience. Ce que tu fais dans l’app reste sur ton appareil, dans ton propre iCloud (si tu l’actives) ou chez Apple (Game Center, App Store). L’éditeur n’en voit rien.</div>
+<div class="kurz"><strong>En bref :</strong> l’app « {APP} » ne collecte aucune donnée sur toi. Pas de compte, pas de publicité, pas de suivi, pas de mesure d’audience. Ce que tu fais dans l’app reste sur ton appareil, dans ton propre iCloud (s’il est activé pour Partie sur ton appareil) ou chez Apple (Game Center, App Store). L’éditeur n’en voit rien.</div>
 <p><em>Cette page est une traduction. En cas de divergence, la <a href="../de/datenschutz.html" hreflang="de">version allemande</a> fait foi.</em></p>
 
 <h2>1. Responsable du traitement</h2>
@@ -543,13 +543,13 @@ FR["confidentialite"] = ("Politique de confidentialité", f"""
 </ul>
 
 <h2>3. Données sur ton appareil</h2>
-<p>Les parties, les statistiques, les succès, les réglages et les joueurs que tu crées (nom et, si tu le souhaites, une photo de profil) sont enregistrés uniquement sur ton appareil. Tu choisis la photo avec le sélecteur de photos du système ; l’app ne reçoit que l’image choisie, pas l’accès à ta photothèque. Dans « Données », dans les réglages de l’app, tu peux tout voir et tout effacer. Si tu supprimes l’app, ces données disparaissent de l’appareil (sauf une copie iCloud que tu aurais activée, voir ci-dessous).</p>
+<p>Les parties, les statistiques, les succès, les réglages et les joueurs que tu crées (nom et, si tu le souhaites, une photo de profil) sont enregistrés sur ton appareil et, si iCloud est activé, dans ton propre iCloud (voir ci-dessous). Tu choisis la photo avec le sélecteur de photos du système ; l’app ne reçoit que l’image choisie, pas l’accès à ta photothèque. Dans « Données », dans les réglages de l’app, tu peux tout voir et tout effacer. Si tu supprimes l’app, ces données disparaissent de l’appareil (la copie dans ton iCloud est conservée, voir ci-dessous).</p>
 <p>Si tu saisis le nom d’autres personnes qui jouent avec toi, tu les traites à titre purement privé sur ton appareil.</p>
 
 <h2>4. Les fonctions en détail</h2>
 <table>
 <tr><th>Fonction</th><th>Ce qui se passe</th></tr>
-<tr><td>Synchronisation iCloud</td><td>Si tu l’actives, l’app enregistre une copie dans <em>ta base de données iCloud privée</em> (CloudKit) pour que tes appareils aient le même état. Les données se trouvent dans ton compte iCloud chez Apple. L’éditeur n’y a pas accès. Tu peux la désactiver à tout moment.</td></tr>
+<tr><td>Synchronisation iCloud</td><td>Si iCloud est activé pour Partie sur ton appareil, l’app enregistre automatiquement une copie dans <em>ta base de données iCloud privée</em> (CloudKit) pour que tes appareils aient le même état. Les données se trouvent dans ton compte iCloud chez Apple. L’éditeur n’y a pas accès. Tu peux désactiver cela à tout moment dans les Réglages d’iOS, sous ton nom → iCloud.</td></tr>
 <tr><td>Game Center</td><td>Si tu es connecté à Game Center, l’app transmet à Apple tes meilleurs scores et tes succès. Tu choisis ton nom affiché et ta visibilité dans Game Center. Apple les traite selon ses règles de confidentialité ; l’éditeur ne reçoit aucune donnée.</td></tr>
 <tr><td>En ligne avec des amis</td><td>Si tu invites quelqu’un à une partie via Game Center ou si tu acceptes une invitation, Apple établit la connexion. Ton nom affiché dans Game Center et les coups joués sont transmis aux personnes avec qui tu joues. L’éditeur n’exploite aucun serveur pour cela et ne reçoit rien. Sans invitation, aucune connexion n’a lieu.</td></tr>
 <tr><td>Défier des amis</td><td>Si tu défies quelqu’un via Game Center de jouer la même partie, Apple crée pour cela une partie au tour par tour. Elle ne contient que la tâche (quel jeu, niveau et valeur de départ), ton nom affiché dans Game Center et ton résultat (par exemple réussi, points ou temps). Les personnes invitées le voient et ajoutent leur propre résultat. Un lien d’invitation contient ton jeu, ton nom affiché et un nombre aléatoire, aucun identifiant te concernant. Apple gère cela selon ses règles de confidentialité ; l’éditeur n’exploite aucun serveur pour cela et ne reçoit rien. En mode enfant, il n’y a pas de défis.</td></tr>
@@ -599,9 +599,9 @@ FR["assistance"] = ("Assistance", f"""
 
 <h2>Questions fréquentes</h2>
 <h3>Comment transférer mes parties sur un nouvel appareil ?</h3>
-<p>Active la synchronisation iCloud dans les réglages de l’app (sur tous les appareils avec le même identifiant Apple). Les données se trouvent dans ton iCloud privé, pas chez l’éditeur.</p>
+<p>Connecte-toi avec le même identifiant Apple sur tous les appareils et laisse iCloud activé pour Partie dans les Réglages d’iOS. L’app se synchronise alors automatiquement ; il n’y a pas d’interrupteur pour cela dans l’app. Les données se trouvent dans ton iCloud privé, pas chez l’éditeur.</p>
 <h3>Comment effacer mes données ?</h3>
-<p>Dans « Données », dans les réglages de l’app, tu vois tout et tu peux tout effacer. Supprimer l’app efface toutes les données de l’appareil. Si tu as utilisé la synchronisation iCloud, supprime aussi l’entrée dans Réglages d’iOS → Identifiant Apple → iCloud → Gérer le stockage.</p>
+<p>Dans « Données », dans les réglages de l’app, tu vois tout et tu peux tout effacer. Supprimer l’app efface toutes les données de l’appareil. Si iCloud était activé pour Partie, supprime aussi l’entrée dans Réglages d’iOS → Identifiant Apple → iCloud → Gérer le stockage.</p>
 <h3>L’appareil photo ne lit pas mes dés.</h3>
 <p>Pose les dés côte à côte sur une surface unie et bien éclairée. Vérifie dans les Réglages d’iOS que l’app a accès à l’appareil photo. Tu peux aussi saisir les points à la main.</p>
 <h3>Le deuxième appareil ne trouve pas l’appareil de jeu.</h3>
